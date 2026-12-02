@@ -1,11 +1,11 @@
 {
     "freeMusic":  {
                       "appName":  "Free Music",
-                      "version":  "1.1.7",
-                      "versionCode":  1020,
-                      "apkUrl":  "https://github.com/baninafra/free-media/releases/download/free-music-v1.1.7/FreeMusic-v1.1.7.apk",
-                      "notes":  "En PC: el mini reproductor (Ctrl+Shift+M) ya no se sale de la pantalla en los bordes ni con dos monitores de distinta escala.",
-                      "exeUrl":  "https://github.com/baninafra/free-media/releases/download/free-music-v1.1.7/FreeMusic-v1.1.7-setup.exe"
+                      "version":  "1.2.0",
+                      "versionCode":  1021,
+                      "apkUrl":  "https://github.com/baninafra/free-media/releases/download/free-music-v1.2.0/FreeMusic-v1.2.0.apk",
+                      "notes":  "Nuevo: cuentas y amigos. Abri una sala desde Amigos y escuchen la misma musica al mismo tiempo.",
+                      "exeUrl":  "https://github.com/baninafra/free-media/releases/download/free-music-v1.2.0/FreeMusic-v1.2.0-setup.exe"
                   },
     "freeVideo":  {
                       "appName":  "Free Video",
