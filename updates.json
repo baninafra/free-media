@@ -1,11 +1,11 @@
 {
     "freeMusic":  {
                       "appName":  "Free Music",
-                      "version":  "1.2.0",
-                      "versionCode":  1021,
-                      "apkUrl":  "https://github.com/baninafra/free-media/releases/download/free-music-v1.2.0/FreeMusic-v1.2.0.apk",
-                      "notes":  "Nuevo: cuentas y amigos. Abri una sala desde Amigos y escuchen la misma musica al mismo tiempo.",
-                      "exeUrl":  "https://github.com/baninafra/free-media/releases/download/free-music-v1.2.0/FreeMusic-v1.2.0-setup.exe"
+                      "version":  "1.2.1",
+                      "versionCode":  1022,
+                      "apkUrl":  "https://github.com/baninafra/free-media/releases/download/free-music-v1.2.1/FreeMusic-v1.2.1.apk",
+                      "notes":  "Sincronizacion de favoritos, playlists e historial entre PC y celular con tu cuenta, y cierre rapido de salas.",
+                      "exeUrl":  "https://github.com/baninafra/free-media/releases/download/free-music-v1.2.1/FreeMusic-v1.2.1-setup.exe"
                   },
     "freeVideo":  {
                       "appName":  "Free Video",
