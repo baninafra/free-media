@@ -1,11 +1,11 @@
 {
     "freeMusic": {
         "appName": "Free Music",
-        "version": "1.2.2",
-        "versionCode": 1023,
-        "apkUrl": "https://github.com/baninafra/free-media/releases/download/free-music-v1.2.2/FreeMusic-v1.2.2.apk",
-        "notes": "Las playlists importadas se actualizan solas cuando cambias la original en YouTube Music o Spotify, y las reproducciones ahora coinciden con YT Music y se refrescan.",
-        "exeUrl": "https://github.com/baninafra/free-media/releases/download/free-music-v1.2.2/FreeMusic-v1.2.2-setup.exe"
+        "version": "1.2.3",
+        "versionCode": 1024,
+        "apkUrl": "https://github.com/baninafra/free-media/releases/download/free-music-v1.2.3/FreeMusic-v1.2.3.apk",
+        "notes": "Las canciones ya no se cortan a los pocos segundos de empezar, y volvió el botón de minimizar en PC.",
+        "exeUrl": "https://github.com/baninafra/free-media/releases/download/free-music-v1.2.3/FreeMusic-v1.2.3-setup.exe"
     },
     "freeVideo": {
         "appName": "Free Video",
