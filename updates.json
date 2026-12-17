@@ -1,11 +1,11 @@
 {
     "freeMusic": {
         "appName": "Free Music",
-        "version": "1.2.3",
-        "versionCode": 1024,
-        "apkUrl": "https://github.com/baninafra/free-media/releases/download/free-music-v1.2.3/FreeMusic-v1.2.3.apk",
-        "notes": "Las canciones ya no se cortan a los pocos segundos de empezar, y volvió el botón de minimizar en PC.",
-        "exeUrl": "https://github.com/baninafra/free-media/releases/download/free-music-v1.2.3/FreeMusic-v1.2.3-setup.exe"
+        "version": "1.2.4",
+        "versionCode": 1025,
+        "apkUrl": "https://github.com/baninafra/free-media/releases/download/free-music-v1.2.4/FreeMusic-v1.2.4.apk",
+        "notes": "La canción ya no se corta al abrir la app, las letras van palabra por palabra y sin desfase, y el botón Reproducir de una playlist la arranca desde el principio.",
+        "exeUrl": "https://github.com/baninafra/free-media/releases/download/free-music-v1.2.4/FreeMusic-v1.2.4-setup.exe"
     },
     "freeVideo": {
         "appName": "Free Video",
