@@ -1,11 +1,11 @@
 {
     "freeMusic": {
         "appName": "Free Music",
-        "version": "1.2.5",
-        "versionCode": 1026,
-        "apkUrl": "https://github.com/baninafra/free-media/releases/download/free-music-v1.2.5/FreeMusic-v1.2.5.apk",
-        "notes": "Las letras ya no titilan: la línea que suena se pinta palabra por palabra de forma pareja.",
-        "exeUrl": "https://github.com/baninafra/free-media/releases/download/free-music-v1.2.5/FreeMusic-v1.2.5-setup.exe"
+        "version": "1.2.6",
+        "versionCode": 1027,
+        "apkUrl": "https://github.com/baninafra/free-media/releases/download/free-music-v1.2.6/FreeMusic-v1.2.6.apk",
+        "notes": "La letra ya no se demora al pasar de una frase a otra: la línea nueva se marca al instante.",
+        "exeUrl": "https://github.com/baninafra/free-media/releases/download/free-music-v1.2.6/FreeMusic-v1.2.6-setup.exe"
     },
     "freeVideo": {
         "appName": "Free Video",
